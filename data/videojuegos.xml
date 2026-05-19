@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalogo>
+    <videojuego id="VJ001">
+        <nombre>The Legend of Zelda: Tears of the Kingdom</nombre>
+        <empresa>hola</empresa>
+        <genero>Aventura / Mundo Abierto</genero>
+        <anyo>2023</anyo>
+    </videojuego>
+    <videojuego id="VJ002">
+        <nombre>Elden Ring</nombre>
+        <empresa>FromSoftware</empresa>
+        <genero>Action RPG / Souls-like</genero>
+        <anyo>2022</anyo>
+    </videojuego>
+    <videojuego id="VJ003">
+        <nombre>God of War Ragnarok</nombre>
+        <empresa>Santa Monica Studio</empresa>
+        <genero>Accion / Aventura</genero>
+        <anyo>2022</anyo>
+    </videojuego>
+    <videojuego id="VJ004">
+        <nombre>Hogwarts Legacy</nombre>
+        <empresa>Avalanche Software</empresa>
+        <genero>RPG / Mundo Abierto</genero>
+        <anyo>2023</anyo>
+    </videojuego>
+    <videojuego id="VJ005">
+        <nombre>Cyberpunk 2077</nombre>
+        <empresa>CD Projekt Red</empresa>
+        <genero>RPG / Mundo Abierto</genero>
+        <anyo>2020</anyo>
+    </videojuego>
+    <videojuego id="VJ006">
+        <nombre>Red Dead Redemption 2</nombre>
+        <empresa>Rockstar Games</empresa>
+        <genero>Accion / Aventura</genero>
+        <anyo>2018</anyo>
+    </videojuego>
+    <videojuego id="VJ007">
+        <nombre>Hades</nombre>
+        <empresa>Supergiant Games</empresa>
+        <genero>Roguelike / Accion</genero>
+        <anyo>2020</anyo>
+    </videojuego>
+    <videojuego id="VJ008">
+        <nombre>Hollow Knight</nombre>
+        <empresa>Team Cherry</empresa>
+        <genero>Metroidvania / Plataformas</genero>
+        <anyo>2017</anyo>
+    </videojuego>
+    <videojuego id="VJ009">
+        <nombre>FIFA 23</nombre>
+        <empresa>EA Sports</empresa>
+        <genero>Deportes / Futbol</genero>
+        <anyo>2022</anyo>
+    </videojuego>
+    <videojuego id="VJ010">
+        <nombre>Minecraft</nombre>
+        <empresa>Mojang Studios</empresa>
+        <genero>Sandbox / Supervivencia</genero>
+        <anyo>2000</anyo>
+    </videojuego>
+</catalogo>
